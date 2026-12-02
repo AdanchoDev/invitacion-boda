@@ -49,13 +49,13 @@ window.INVITACION = {
       "Hay momentos que se esperan toda la vida. Este es uno de ellos y queremos compartirlo contigo.",
     bendicion: "Con la bendición de Dios y de nuestros padres",
     padres: [
-      { titulo: "Padres de la novia", nombres: ["Alejandro Flores", "Lorena Lopez"] },
-      { titulo: "Padres del novio", nombres: ["Sergio Padilla", "Patricia Baeza"] },
+      { titulo: "Padres del novio", nombres: ["Sergio Jorge Padilla Mendoza", "Patricia Baeza Avilés"] },
+      { titulo: "Padres de la novia", nombres: ["Alejandro Flores Flores", "Lorena López Toriz"] },
     ],
     padrinos: [
-      { rol: "Velación", nombres: "Ricardo y Mónica Herrera" }, // EJEMPLO
-      { rol: "Anillos", nombres: "Luis y Ana Sofía Pech" }, // EJEMPLO
-      { rol: "Lazo", nombres: "Jorge y Marisol Canul" }, // EJEMPLO
+      { rol: "Velación", nombres: "Andrés Lima Flores y Widnelia Pastrana Corona" }, // EJEMPLO
+      //{ rol: "Anillos", nombres: "Luis y Ana Sofía Pech" }, // EJEMPLO
+      //{ rol: "Lazo", nombres: "Jorge y Marisol Canul" }, // EJEMPLO
     ],
   },
 
