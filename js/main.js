@@ -273,6 +273,62 @@
 
   /* ---------- Cuenta regresiva ---------- */
   const cdGrid = $("[data-countdown]");
+  const weddingCalendar = $("[data-wedding-calendar]");
+  if (weddingCalendar) {
+    const calendarMonth = $("[data-calendar-month]", weddingCalendar);
+    const weekdaysRow = $("[data-calendar-weekdays]", weddingCalendar);
+    const daysBody = $("[data-calendar-days]", weddingCalendar);
+    const year = Number(larga.year);
+    const month = Number(partsOf({ month: "numeric" }).month);
+    const weddingDay = Number(larga.day);
+    const monthDays = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    const startOffset = (new Date(Date.UTC(year, month - 1, 1)).getUTCDay() + 6) % 7;
+    const weekdays = [
+      ["Lu", "Lunes"], ["Ma", "Martes"], ["Mi", "Miércoles"], ["Ju", "Jueves"],
+      ["Vi", "Viernes"], ["Sá", "Sábado"], ["Do", "Domingo"],
+    ];
+
+    calendarMonth.textContent = `${cap(larga.month)} ${larga.year}`;
+    weekdays.forEach(([shortName, fullName]) => {
+      const th = document.createElement("th");
+      th.scope = "col";
+      th.textContent = shortName;
+      th.title = fullName;
+      weekdaysRow.append(th);
+    });
+
+    const weekCount = Math.ceil((startOffset + monthDays) / 7);
+    for (let week = 0; week < weekCount; week++) {
+      const row = document.createElement("tr");
+      for (let weekday = 0; weekday < 7; weekday++) {
+        const day = week * 7 + weekday - startOffset + 1;
+        const cell = document.createElement("td");
+        if (day < 1 || day > monthDays) {
+          cell.setAttribute("aria-hidden", "true");
+        } else {
+          const date = document.createElement("span");
+          date.className = "countdown__calendar-day";
+          date.textContent = String(day);
+          if (day === weddingDay) {
+            cell.classList.add("is-wedding-day");
+            cell.setAttribute(
+              "aria-label",
+              `${day} de ${larga.month} de ${larga.year}, día de la boda`
+            );
+            const heart = document.createElement("span");
+            heart.className = "countdown__calendar-heart";
+            heart.setAttribute("aria-hidden", "true");
+            heart.textContent = "♥";
+            date.append(heart);
+          }
+          cell.append(date);
+        }
+        row.append(cell);
+      }
+      daysBody.append(row);
+    }
+  }
+
   if (cdGrid) {
     const slots = $$(".unit", cdGrid).map((u) => ({ num: $("[data-num]", u), label: $("[data-label]", u) }));
     const cdDone = $("[data-countdown-done]");

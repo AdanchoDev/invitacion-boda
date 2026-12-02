@@ -62,22 +62,28 @@ window.INVITACION = {
   // EJEMPLO: cuéntanos su historia real y la ponemos aquí.
   historia: [
     {
-      anio: "2019",
-      titulo: "Un café que se alargó",
+      anio: "2013",
+      titulo: "Un baile de primaria",
       texto:
-        "Nos presentaron unos amigos en una cafetería. Lo que iba a ser un rato se convirtió en toda la tarde.",
+        "Nos conocimos en un baile escolar ahora el tiempo pasó, crecimos, pero el amor se quedó.",
       foto: "https://picsum.photos/id/431/600/800",
     },
     {
-      anio: "2021",
+      anio: "2022",
+      titulo: "De amigos a novios",
+      texto: "Primero fue el baile, luego las cartitas, luego los nervios y de compañeros de baile pasamos a compañeros de vida.",
+      foto: "https://picsum.photos/id/1011/600/800",
+    },
+    {
+      anio: "2022",
       titulo: "Primer viaje juntos",
-      texto: "Bacalar nos regaló el primero de muchos atardeceres. Ahí supimos que viajar juntos era lo nuestro.",
+      texto: "Nuestro libro de aventuras comenzó con un viaje inolvidable a Tolantongo.",
       foto: "https://picsum.photos/id/1011/600/800",
     },
     {
       anio: "2025",
       titulo: "La pregunta",
-      texto: "Frente al mar, al caer la tarde, Adan se arrodilló. Erika dijo que sí antes de que terminara la frase.",
+      texto: "Él se arrodilló y con el corazón en la mano le preguntó a Erika si quería ser su esposa.",
       foto: "https://picsum.photos/id/129/600/800",
     },
     {
@@ -149,19 +155,15 @@ window.INVITACION = {
   preguntas: [
     {
       p: "¿Puedo llevar a mis hijos?",
-      r: "Queremos que sea una celebración para adultos, por eso la invitación es para mayores de 12 años. Gracias por entenderlo.", // EJEMPLO
-    },
-    {
-      p: "¿Qué pasa si mi pase dice 1 persona?",
-      r: "Tu pase indica los lugares que reservamos para ti. Por cupo del lugar no podremos recibir acompañantes extra.",
+      r: "¡Los peques son más que bienvenidos! Solo les pedimos que esten acompañados y bajo la supervisión de un adulto en todo momento para que todos disfrutemos tranquilamente.", // EJEMPLO
     },
     {
       p: "¿A qué hora debo llegar?",
       r: "Te sugerimos llegar 20 minutos antes. La ceremonia empieza puntual a las 12:00 h.",
     },
     { p: "¿Hay estacionamiento?", 
-      r: "El lugar tiene estacionamiento gratuito con servicio de valet." 
-    }, // EJEMPLO
+      r: "Desafortunadamente nuestro lugar de recepción no cuenta con estacionamiento propio. Te recomendamos llegar con tiempo para encontrar un lugar seguro y cercano." 
+    },
   ],
 
   // Música de fondo: empieza al abrir el sobre. Ejemplo: "assets/musica/nuestra-cancion.mp3"
